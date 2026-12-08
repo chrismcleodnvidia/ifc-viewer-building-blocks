@@ -1,12 +1,13 @@
 # CAD converter documentation and notes
 
-Workshop reference · reviewed 19 November 2026
+Workshop reference · findings reviewed 19 November 2026 · SDK references updated 8 December 2026
 
 ## Official documentation
 
 - [Converter overview and getting started](https://github.com/NVIDIA-Omniverse/usd-convert-cad)
 - [CAD-to-USD data mapping](https://github.com/NVIDIA-Omniverse/usd-convert-cad/blob/main/docs/concept_mapping.md) — what is exported and how it is represented.
 - [Known limitations](https://github.com/NVIDIA-Omniverse/usd-convert-cad/blob/main/LIMITATIONS.md)
+- [OpenUSD Exchange SDK documentation](https://docs.omniverse.nvidia.com/usd/code-docs/usd-exchange-sdk/) · [Source repository](https://github.com/NVIDIA-Omniverse/usd-exchange) — higher-level authoring functions for developers building their own USD import/export integrations, helping map native application data to consistent USD assets. This is a development SDK, not a ready-made IFC reader or a replacement for HOOPS Exchange.
 
 The mapping documentation already explains one-way CAD/IFC → USD conversion, the absence of a general round trip, and the supported IFC relationships. The observations below supplement those references.
 
