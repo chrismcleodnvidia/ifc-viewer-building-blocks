@@ -2,6 +2,12 @@
 
 An agent-readable reference for integrating IFC inspection and RTX rendering into a customer application. This is a guide to existing components, not a new viewer framework or an installable skill. Start with the host application's architecture and reuse the components below.
 
+## Optional complete reference application
+
+The [BIM Scan Workbench](https://github.com/chrismcleodnvidia/bim-scan-workbench) packages the demonstrated application source separately: OVStage/OVRTX/OVStream viewer, IFC inspector, appearance controls, walkthrough and optional scan planning/capture/review. Start an agent with its [AGENTS.md](https://github.com/chrismcleodnvidia/bim-scan-workbench/blob/main/AGENTS.md); Claude and other coding agents follow the same model-independent instructions. The repository includes setup, architecture, data contracts, tests and adaptation caveats.
+
+The application was demonstrated with NVIDIA CAD Converter output, but can consume a Nemetschek exporter or conversion-service result after adapting the IFC metadata lookup. It does not require that specific converter architecturally. The source was exercised on Linux ARM64; fresh-checkout GPU validation and other-platform qualification are explicitly distinguished from CPU packaging tests. Use this application when a complete starting point helps; use the individual building blocks below when integrating into an existing product.
+
 ## CAD conversion reference
 
 [CAD converter documentation and notes](docs/cad-converter-notes.md) links to the official NVIDIA documentation and summarises specific IFC observations, distinguishing implementation options from confirmed limitations.
